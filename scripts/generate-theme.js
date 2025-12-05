@@ -83,7 +83,7 @@ const css = `
 }
 `;
 
-const outPath = path.join(process.cwd(), "app/theme-env.css");
+const outPath = path.join(process.cwd(), "app/theme.css");
 fs.writeFileSync(outPath, css);
 
-console.log("Generated theme-env.css");
+console.log("Generated theme.css");
